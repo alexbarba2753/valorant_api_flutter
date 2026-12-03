@@ -77,3 +77,17 @@ Asegúrate de tener instalado **Flutter SDK** y sigue estos pasos desde la carpe
    flutter analyze
    flutter test
    ```
+
+   
+## CAPTURA DEL FUNCIONMIENTO
+<img width="300" height="700" alt="WhatsApp Image 2026-12-03 at 3 58 16 PM (4)" src="https://github.com/user-attachments/assets/4b19e414-ec1b-4b15-b345-1caa3ba8e168" />
+<img width="300" height="700" alt="WhatsApp Image 2026-12-03 at 3 58 16 PM (3)" src="https://github.com/user-attachments/assets/49b91a15-4fcf-482c-b4e4-8ca5e2a2db97" />
+<img width="300" height="700" alt="WhatsApp Image 2026-12-03 at 3 58 16 PM (2)" src="https://github.com/user-attachments/assets/dcbda6f2-e924-48c2-b3e9-b563a0571667" />
+<img width="300" height="700" alt="WhatsApp Image 2026-12-03 at 3 58 16 PM (1)" src="https://github.com/user-attachments/assets/42ff91ef-7c58-4099-8a22-0ba61c6cfea1" />
+<img width="300" height="700" alt="WhatsApp Image 2026-12-03 at 3 58 16 PM" src="https://github.com/user-attachments/assets/272ef2cb-3488-4e03-b75f-d47ba2435ce7" />
+
+
+
+
+
+
